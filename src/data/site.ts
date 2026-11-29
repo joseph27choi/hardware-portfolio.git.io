@@ -31,6 +31,21 @@ const projectImages = `${import.meta.env.BASE_URL}images/`;
 
 export const projects: Project[] = [
   {
+    id: 'cuecircle',
+    category: 'Mobile and web app',
+    title: 'CueCircle',
+    summary:
+      'A family app that combines chat, optional location and battery sharing, and habit cues in one place.',
+    technologies: ['Expo', 'React Native', 'TypeScript', 'Cloudflare Workers'],
+    visual: 'cuecircle',
+    link: { href: 'https://github.com/joseph27choi/cuecircle', label: 'View source on GitHub' },
+    details: {
+      challenge: 'Give a small family one place to check in, share updates, and use everyday moments as reminders for habits.',
+      approach: 'Built an Expo app and a browser version that connect to the same family API. The feed combines messages with phone pickup and movement cues.',
+      outcome: 'Family members can chat from the app or browser and choose when to share their location. The browser can log pickup cues manually.',
+    },
+  },
+  {
     id: 'matrix-vector-accelerator',
     category: 'FPGA accelerator',
     title: 'Matrix–vector accelerator',
@@ -67,21 +82,6 @@ export const projects: Project[] = [
       challenge: 'Coordinate instruction execution across five processor stages.',
       approach: 'Implemented fetch, decode, execute, memory, and writeback.',
       outcome: 'Tested the processor on FPGA hardware.',
-    },
-  },
-  {
-    id: 'cuecircle',
-    category: 'Mobile and web app',
-    title: 'CueCircle',
-    summary:
-      'A family app that combines chat, optional location and battery sharing, and habit cues in one place.',
-    technologies: ['Expo', 'React Native', 'TypeScript', 'Cloudflare Workers'],
-    visual: 'cuecircle',
-    link: { href: 'https://github.com/joseph27choi/cuecircle', label: 'View source on GitHub' },
-    details: {
-      challenge: 'Give a small family one place to check in, share updates, and use everyday moments as reminders for habits.',
-      approach: 'Built an Expo app and a browser version that connect to the same family API. The feed combines messages with phone pickup and movement cues.',
-      outcome: 'Family members can chat from the app or browser and choose when to share their location. The browser can log pickup cues manually.',
     },
   },
 ];

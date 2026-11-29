@@ -133,7 +133,7 @@ function App() {
         <section id="work" className={`${styles.work} ${styles.shell}`} aria-labelledby="work-title">
           <div className={styles.sectionIntro}>
             <div><p className={styles.eyebrow}><span /> SELECTED WORK</p><h2 id="work-title">Hardware<br /><em>and software.</em></h2></div>
-            <p>Explore an FPGA accelerator, a RISC-V processor, and a family app for check-ins and habit cues.</p>
+            <p>Explore CueCircle, a family app for check-ins and habit cues, alongside an FPGA accelerator and a RISC-V processor.</p>
           </div>
 
           <div className={styles.projectPicker} role="group" aria-label="Choose a project">
