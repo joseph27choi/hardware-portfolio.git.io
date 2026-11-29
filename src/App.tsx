@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { CueCirclePreview } from './components/CueCirclePreview';
 import { projects, site, type ProjectVisual } from './data/site';
 import { useActiveSection } from './hooks/useActiveSection';
 import styles from './App.module.css';
@@ -61,6 +62,8 @@ function HeroVisual() {
 }
 
 function ProjectArtwork({ variant }: { variant: ProjectVisual }) {
+  if (variant === 'cuecircle') return <CueCirclePreview />;
+
   return (
     <div className={`${styles.projectArtwork} ${variant === 'signals' ? styles.signalArtwork : ''}`} aria-hidden="true">
       <div className={styles.artworkMeta}><span>PROJECT VISUAL</span><span>IMAGE SLOT</span></div>
@@ -121,7 +124,7 @@ function App() {
               <a className={styles.primaryButton} href="#work">Explore projects</a>
               <a className={styles.inlineLink} href="#about">About me</a>
             </div>
-            <div className={styles.heroCaption}><span className={styles.captionDot} /> ACCELERATOR / PROCESSOR / FPGA HARDWARE</div>
+            <div className={styles.heroCaption}><span className={styles.captionDot} /> FPGA SYSTEMS / MOBILE &amp; WEB APPS</div>
           </div>
           <HeroVisual />
           <a className={styles.scrollPrompt} href="#work">SCROLL TO EXPLORE <span /></a>
@@ -129,8 +132,8 @@ function App() {
 
         <section id="work" className={`${styles.work} ${styles.shell}`} aria-labelledby="work-title">
           <div className={styles.sectionIntro}>
-            <div><p className={styles.eyebrow}><span /> SELECTED WORK</p><h2 id="work-title">Designs built<br /><em>in logic.</em></h2></div>
-            <p>Two FPGA systems: a focused compute accelerator and a programmable processor. Select one to explore the hardware behind it.</p>
+            <div><p className={styles.eyebrow}><span /> SELECTED WORK</p><h2 id="work-title">Hardware<br /><em>and software.</em></h2></div>
+            <p>Explore an FPGA accelerator, a RISC-V processor, and a family app for check-ins and habit cues.</p>
           </div>
 
           <div className={styles.projectPicker} role="group" aria-label="Choose a project">
@@ -175,7 +178,7 @@ function App() {
                   {activeProject.technologies.map((technology) => <li key={technology}>{technology}</li>)}
                 </ul>
               )}
-              {activeProject.link && <a className={styles.inlineLink} href={activeProject.link}>Explore project</a>}
+              {activeProject.link && <a className={styles.inlineLink} href={activeProject.link.href}>{activeProject.link.label}</a>}
             </div>
           </article>
 

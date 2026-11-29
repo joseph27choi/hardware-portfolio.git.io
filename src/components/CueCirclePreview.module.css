@@ -1,0 +1,147 @@
+.preview {
+  display: flex;
+  flex-direction: column;
+  min-height: inherit;
+  height: 100%;
+  margin: 0;
+  background: #dce8de;
+  color: #20332f;
+}
+
+.screens {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  align-content: center;
+  gap: 14px;
+  flex: 1;
+  padding: clamp(14px, 2vw, 28px);
+}
+
+.screen {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #d4ddd2;
+  border-radius: 14px;
+  background: #f4f1ea;
+  box-shadow: 0 5px 14px #21423716;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.header {
+  display: grid;
+  gap: 3px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #f47d63;
+}
+
+.wordmark {
+  color: #52675e;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.heading {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 750;
+  letter-spacing: -.03em;
+}
+
+.location,
+.habit,
+.feed li {
+  display: grid;
+  gap: 4px;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+.location {
+  margin-top: 12px;
+  background: #214b40;
+  color: #fff;
+}
+
+.location span {
+  color: #c2ddd4;
+}
+
+.sectionLabel {
+  margin: 14px 0 7px;
+  font-weight: 750;
+}
+
+.members,
+.feed {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.members li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 7px;
+  padding: 7px 9px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.members li span {
+  padding: 2px 7px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.sharing {
+  color: #2f6648;
+  background: #e1efe3;
+}
+
+.paused {
+  color: #526057;
+  background: #eeefe8;
+}
+
+.habit {
+  margin-top: 13px;
+  background: #fbe2d7;
+}
+
+.habit span {
+  color: #8a3a29;
+}
+
+.feed {
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.feed .incoming {
+  justify-self: start;
+  background: #fff;
+}
+
+.feed .outgoing {
+  justify-self: end;
+  background: #214b40;
+  color: #fff;
+}
+
+.feed .cue {
+  background: #e4ebdf;
+}
+
+.preview figcaption {
+  padding: 11px 18px;
+  background: #0e252e;
+  color: #b7cbc9;
+  font-size: 12px;
+  line-height: 1.4;
+}

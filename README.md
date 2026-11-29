@@ -1,6 +1,6 @@
 # Digital Systems Portfolio
 
-A responsive React portfolio built with TypeScript, Vite, and imported CSS Modules. It features Joseph Choi's FPGA accelerator and RISC-V processor.
+A responsive React portfolio built with TypeScript, Vite, and imported CSS Modules. It features Joseph Choi's FPGA accelerator, RISC-V processor, and CueCircle app.
 
 ## Run locally
 
@@ -23,7 +23,7 @@ Edit [`src/data/site.ts`](src/data/site.ts) to change the introduction, about te
 
 - A title, summary, category, and technology list
 - Challenge, approach, and outcome text
-- An optional link
+- An optional link with a label
 - An optional image with alt text
 
 Place images in `public/images/` and set a project's image `src` to `${projectImages}your-file.jpg` in a template literal. Include alt text and a caption. Without an image, the site displays a styled placeholder visual. Adding an entry to the `projects` array automatically adds it to the project selector.

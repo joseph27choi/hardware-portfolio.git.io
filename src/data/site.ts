@@ -1,4 +1,4 @@
-export type ProjectVisual = 'modules' | 'signals';
+export type ProjectVisual = 'modules' | 'signals' | 'cuecircle';
 
 export type Project = {
   id: string;
@@ -8,7 +8,7 @@ export type Project = {
   technologies: string[];
   visual: ProjectVisual;
   image?: { src: string; alt: string; caption: string; sourceHref?: string };
-  link?: string;
+  link?: { href: string; label: string };
   details: {
     challenge: string;
     approach: string;
@@ -21,9 +21,9 @@ export const site = {
   name: 'Joseph Choi',
   discipline: 'Embedded and hardware engineer',
   introduction:
-    'I build and test FPGA systems, from dedicated compute hardware to a RISC-V processor.',
+    'I build FPGA systems and apps, from a RISC-V processor tested on hardware to a shared space for family check-ins.',
   about:
-    'I’m Joseph Choi, an embedded and hardware engineer interested in how architecture becomes working hardware. My recent work includes a matrix–vector accelerator on a Kria KV260 board and a RISC-V processor, both tested on physical FPGA hardware.',
+    'I’m Joseph Choi, an embedded and hardware engineer. I’ve built and tested a matrix–vector accelerator and a RISC-V processor on FPGA hardware. I also built CueCircle, a family app that combines messaging, location sharing, and habit cues.',
   email: '',
 };
 
@@ -67,6 +67,21 @@ export const projects: Project[] = [
       challenge: 'Coordinate instruction execution across five processor stages.',
       approach: 'Implemented fetch, decode, execute, memory, and writeback.',
       outcome: 'Tested the processor on FPGA hardware.',
+    },
+  },
+  {
+    id: 'cuecircle',
+    category: 'Mobile and web app',
+    title: 'CueCircle',
+    summary:
+      'A family app that combines chat, optional location and battery sharing, and habit cues in one place.',
+    technologies: ['Expo', 'React Native', 'TypeScript', 'Cloudflare Workers'],
+    visual: 'cuecircle',
+    link: { href: 'https://github.com/joseph27choi/cuecircle', label: 'View source on GitHub' },
+    details: {
+      challenge: 'Give a small family one place to check in, share updates, and use everyday moments as reminders for habits.',
+      approach: 'Built an Expo app and a browser version that connect to the same family API. The feed combines messages with phone pickup and movement cues.',
+      outcome: 'Family members can chat from the app or browser and choose when to share their location. The browser can log pickup cues manually.',
     },
   },
 ];

@@ -42,7 +42,7 @@
 .sectionIntro { display: grid; grid-template-columns: 1.4fr .7fr; align-items: end; gap: 8%; margin-bottom: 62px; }
 .sectionIntro h2, .about h2 { margin: 0; font-size: clamp(52px, 5.8vw, 84px); font-weight: 650; line-height: 1.06; letter-spacing: -.068em; }
 .sectionIntro > p { max-width: 390px; margin: 0 0 7px; color: #aebfc1; font-size: 18px; line-height: 1.7; }
-.projectPicker { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
+.projectPicker { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 175px), 1fr)); gap: 10px; margin-bottom: 14px; }
 .projectPickerButton { display: flex; flex-direction: column; gap: 5px; min-height: 94px; padding: 20px 23px; border: 1px solid #34515a; border-radius: 6px; background: #0c1c25; color: #e8f0ed; text-align: left; transition: border-color .2s, background .2s, transform .2s; }
 .projectPickerButton:hover { border-color: #79c3ad; transform: translateY(-2px); }
 .projectPickerActive { border-color: #a4e79d; background: #17302f; box-shadow: inset 0 3px 0 #c9fb8b; }
